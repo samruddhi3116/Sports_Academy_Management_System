@@ -52,7 +52,39 @@ The Sports Academy Management System is a web-based application used to manage s
 
 
 	
+# User stories
 
+1. Student Management
+
+   As an Admin, I want to add, update, delete, and view student details so that I can maintain student records easily.
+
+2. Attendance Management
+
+   As an Admin, I want to mark and manage student attendance so that I can track students' daily presence.
+
+3. Fees Management
+
+   As an Accountant, I want to manage student fee payments so that I can maintain payment records and track pending fees.
+
+4. Competition Management
+
+   As an Admin, I want to organize and manage sports competitions so that students can participate in different sports events.
+
+5. Equipment Management
+
+   As an Equipment Manager, I want to manage sports equipment records so that equipment availability can be tracked properly.
+
+6. Student Login
+
+   As a Student, I want to log in to my account so that I can access my personal information securely.
+
+7. View Attendance
+
+   As a Student, I want to view my attendance records so that I can check my attendance status.
+
+8. View Fee Details
+
+   As a Student, I want to view my fee details so that I can check paid and pending fees.
 
 
 # Project Modules
