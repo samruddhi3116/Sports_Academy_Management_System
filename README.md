@@ -1,11 +1,11 @@
 # Sports_Academy_Management_System
 
-#About Project
+# About Project
 
 The Sports Academy Management System is a web-based application used to manage sports academy activities. Admin can manage students, attendance, fees, competitions, and sports equipment. Students can log in to view their personal information and records.
 
-#Features
-##Admin
+# Features
+## Admin
 
 Manage student details (Add, Update, Delete, View).
 Manage student attendance.
@@ -14,7 +14,7 @@ Manage sports competitions.
 Manage sports equipment.
 View academy information.
 
-##Student
+## Student
 
 Login to their account.
 View personal details.
@@ -22,13 +22,13 @@ View attendance records.
 Check fee details.
 View competition information.
 
-#Technologies Used
+# Technologies Used
 
 Frontend:
 Backend:
 Database:
 
-#Project Modules
+# Project Modules
 
 Admin Login
 Student Management
@@ -39,13 +39,17 @@ Equipment Management
 Student Login
 Student Dashboard
 
-#Installation
+# Installation
 
 Download or clone the project.
 Set up the database.
 Configure the database connection.
 Run the project on your local server.
 
-#Objective
+# Objective
 
 The main objective of this project is to reduce manual work and make sports academy 
+
+# Project Purpose
+
+This project is developed to digitize sports academy operations by providing an efficient and user-friendly management system for administrators and students.
