@@ -48,7 +48,7 @@ Database:
 | 3 | Sports Coach | Monitors student performance and training activities. |
 | 4 | Accountant | Maintains fee records and payment details. |
 | 5 | Equipment Manager | Manages sports equipment and availability. |
-| 6 | Parents | Monitor student progress and attendance. |
+
 
 
 	
