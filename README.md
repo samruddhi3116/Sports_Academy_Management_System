@@ -39,18 +39,16 @@ Database:
 
 
 # Stakeholder Identification:
-Sr. No.    Stakeholder         Role and Responsibility
-	
-1            Admin              Manages the entire system, including students, attendance, fees, competitions, and sports equipment.
+## Stakeholders
 
-2            Students           Log in to the system to view personal details, attendance, fee status, and competition information.
-	
-3            Coach              Monitors student performance, manages training activities, and helps track student participation.
-
-4            Accountant         Maintains fee records, tracks payments, and manages pending fees.
-	
-5            Equipment Manager  Maintains sports equipment records and manages equipment availability and distribution.
-	
+| Sr. No. | Stakeholder | Role and Responsibility |
+|---------|-------------|-------------------------|
+| 1 | Admin | Manages students, attendance, fees, competitions and equipment. |
+| 2 | Student | Views personal details, attendance and fee information. |
+| 3 | Sports Coach | Monitors student performance and training activities. |
+| 4 | Accountant | Maintains fee records and payment details. |
+| 5 | Equipment Manager | Manages sports equipment and availability. |
+| 6 | Parents | Monitor student progress and attendance. |
 
 
 	
